@@ -1,0 +1,12 @@
+=== FECHA Y HOST ===
+Thu Dec 10 08:18:53 UTC 2026
+ftp-agentejfjl
+=== USUARIOS Y GRUPOS ===
+uid=1002(ftp_agentejfjl) gid=1002(ftp_agentejfjl) groups=1002(ftp_agentejfjl),100(users),1001(grupo_agentejfjl)
+grupo_agentejfjl:x:1001:ftp_agentejfjl
+=== PUERTOS EN ESCUCHA ===
+tcp   LISTEN 0      4096              0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=923,fd=3),("systemd",pid=1,fd=87))
+tcp   LISTEN 0      32                      *:21              *:*    users:(("vsftpd",pid=1299,fd=3))                     
+tcp   LISTEN 0      4096                 [::]:22           [::]:*    users:(("sshd",pid=923,fd=4),("systemd",pid=1,fd=88))
+=== ESTADO SERVICIO VSFTPD ===
+active

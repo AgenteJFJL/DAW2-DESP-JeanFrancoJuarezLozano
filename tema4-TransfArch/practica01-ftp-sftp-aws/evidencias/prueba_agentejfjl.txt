@@ -1,0 +1,4 @@
+Nombre completo: Jean FRanco Juarez Lozano
+Usuario de GitHub: AgenteJFJL
+Fecha y hora de la prueba: 10/12/2026 09:02:49
+IP publica de la EC2: 100.48.14.56
