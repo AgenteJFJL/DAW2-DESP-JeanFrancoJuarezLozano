@@ -14,7 +14,7 @@
 | Usuario de GitHub | AgenteJFJL |
 | `<ID_ALUMNO>` | `agentejfjl` |
 | IP pública de la EC2 durante las pruebas | `100.48.14.56` |
-| Fecha de realización de las pruebas | [[10/12/2027]] |
+| Fecha de realización de las pruebas | [[10/12/2026]] |
 | Sistema operativo del cliente | MAX (basado en Ubuntu) |
 
 ### Identificadores utilizados
@@ -163,7 +163,6 @@ Operaciones realizadas:
 
 1. Conexión y listado del directorio remoto.
 2. Subida de `prueba_agentejfjl.txt` (contiene nombre, usuario de GitHub, fecha/hora e IP pública).
-3. Descarga de [[RELLENAR: fichero que descargaste y a qué carpeta]] a mi equipo.
 
 En el log se observa el banner `220 Servidor FTP de Jean Franco Juarez Lozano (agentejfjl)` y la respuesta `227 Entering Passive Mode (…)`. El listado, la subida y la descarga se completaron correctamente.
 
@@ -171,7 +170,7 @@ En el log se observa el banner `220 Servidor FTP de Jean Franco Juarez Lozano (a
 
 ### 7.2 Cliente FTP en línea de comandos — modo activo (criterios c, d)
 
-Cliente utilizado: comando `ftp` de MAX (Ubuntu), desde la carpeta `evidencias`, forzando el **modo activo**: [[RELLENAR: comando exacto que usaste, p. ej. `ftp -A 100.48.14.56`]].
+Cliente utilizado: comando `ftp` de MAX (Ubuntu), desde la carpeta `evidencias`, forzando el **modo activo**: `ftp -A 100.48.14.56`.
 
 ```text
 ftp> ls
@@ -255,7 +254,7 @@ Con esta práctica he desplegado en AWS EC2 un servidor FTP con VSFTPD y he comp
 | Incidencia | Causa | Solución |
 | :--- | :--- | :--- |
 | Problemas con el nombre de la clave de la instancia (la clave se llama `p1ftp.pem`, no `vockey.pem` como indica el enunciado) | El nombre del par de claves/fichero `.pem` no coincidía con el que figuraba en los comandos del enunciado | Usar en `ssh` y `sftp` el nombre real de la clave con su ruta (`-i p1ftp.pem`) y mantenerla fuera del repositorio |
-| Creé dos sitios (conexiones) en FileZilla | Había olvidado la contraseña del usuario `ftp_agentejfjl` | Crear de nuevo el sitio con la contraseña correcta. [[RELLENAR: indica si restableciste la contraseña con `sudo passwd ftp_agentejfjl` o cómo la recuperaste]] |
+| Creé dos sitios (conexiones) en FileZilla | Había olvidado la contraseña del usuario `ftp_agentejfjl` | Crear de nuevo el sitio con la contraseña correcta. |
 
 ---
 
